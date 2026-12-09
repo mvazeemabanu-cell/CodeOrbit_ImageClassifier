@@ -1,0 +1,20 @@
+# Image Classification Using a Pretrained Model (CodeOrbit Tech AI Internship - Task 3)
+
+A beginner-friendly Python program that classifies images using MobileNetV2, a small pretrained model from PyTorch.
+
+## Features
+- Uses a pretrained model (no training needed)
+- Classifies a small set of sample images
+- Displays the top 3 predicted labels with confidence
+
+## How the pretrained model works
+MobileNetV2 was already trained on ImageNet (over 1 million images, 1000 categories). When we give it a new image, it resizes it, studies the patterns (shapes, colours, textures) and gives a probability for each category. We show the top 3.
+
+## Setup
+pip install torch torchvision pillow
+
+## Run
+Put a few images in the "images" folder, then:
+python image_classifier_torch.py
+
+Built by Vazeema Banu M
